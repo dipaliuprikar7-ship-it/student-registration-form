@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+    <p>Please fill in your details below.</p>
+
+    <form>
+        <h2>Personal Information</h2>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <br><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="tel" name="mobile" placeholder="Enter mobile number">
+        <br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob">
+        <br><br>
+        <h2>Gender</h2>
+
+        <input type="radio" name="gender" value="Male">
+        <label>Male</label>
+
+        <input type="radio" name="gender" value="Female">
+        <label>Female</label>
+
+        <input type="radio" name="gender" value="Other">
+        <label>Other</label>
+
+        <br><br>
+
+
+        
+        <h2>Select Your Skills</h2>
+
+        <input type="checkbox" name="skills" value="HTML">
+        <label>HTML</label><br>
+
+        <input type="checkbox" name="skills" value="CSS">
+        <label>CSS</label><br>
+
+        <input type="checkbox" name="skills" value="JavaScript">
+        <label>JavaScript</label><br>
+
+        <input type="checkbox" name="skills" value="Python">
+        <label>Python</label>
+
+        <br><br>
+
+        <h2>Course Information</h2>
+
+        <label>Select Course:</label><br>
+
+        <select name="course">
+            <option value="">Select a course:</option>
+            <option value="Full Stack Web Devlopment">Full Stack Web Devlopment</option>
+            <option value="Web Development">Web Development</option>
+            <option value="App Development">App Development</option>
+            <option value="IoT">IoT</option>
+            <option value="AI and ML">AI and ML</option>
+            <option value="Python Programming">Python Programming</option>
+        </select>
+
+        <br><br>
+
+
+        <label>Upload Your Photo:</label><br>
+        <input type="file" name="photo" accept="image/*">
+
+        <br><br>
+
+
+        <h2>Address Details</h2>
+
+        <label>Full Address:</label><br>
+        <textarea name="address" rows="5" cols="30"
+        placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+</body>
+</html>
